@@ -80,7 +80,7 @@ const FeaturedWorkCard = ({
             ) : null}
           </div>
 
-          <h4 className="font-semibold text-3xl leading-tight text-content tablet:text-4xl">
+          <h4 className="font-semibold text-3xl leading-tight text-content tablet:text-4xl tablet:leading-10">
             {project.title}
           </h4>
           <p className="min-h-[4.875em] text-base leading-relaxed text-content-muted">

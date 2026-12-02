@@ -32,7 +32,7 @@ const HomeTemplate = ({ lang, dict, data }) => {
               <p className="max-w-4xl text-xl leading-snug text-content laptop:text-3xl laptop:leading-snug">
                 {dict.home.about.summary}
               </p>
-              <p className="mt-6 max-w-3xl text-base leading-relaxed text-content-muted laptop:text-lg">
+              <p className="mt-6 max-w-3xl text-base leading-relaxed text-content-muted laptop:text-lg laptop:leading-7">
                 {data.aboutpara}
               </p>
             </div>
