@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { NextRequest } from "next/server";
-import { getLocale, middleware } from "./middleware";
+import { getLocale, proxy } from "./proxy";
 
 const withHeader = (value) => ({
   headers: { get: () => value },
@@ -32,9 +32,9 @@ describe("getLocale", () => {
   });
 });
 
-describe("middleware", () => {
+describe("proxy", () => {
   const run = (path, acceptLanguage) =>
-    middleware(
+    proxy(
       new NextRequest(`http://localhost:3000${path}`, {
         headers: acceptLanguage ? { "accept-language": acceptLanguage } : {},
       }),

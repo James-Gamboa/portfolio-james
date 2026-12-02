@@ -20,7 +20,7 @@ export function getLocale(request) {
   }
 }
 
-export function middleware(request) {
+export function proxy(request) {
   const { pathname } = request.nextUrl;
 
   // Root files and assets (robots.txt, sitemap.xml, llms.txt, manifest, icons,

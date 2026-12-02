@@ -37,7 +37,7 @@ const nextConfig = {
   // Inline the (small) CSS in the HTML so it is not render-blocking.
   experimental: { inlineCss: true },
   // Avoid broken webpack vendor-chunks for GSAP on the server bundle
-  serverExternalPackages: ["gsap", "lenis"],
+  serverExternalPackages: ["gsap"],
   images: {
     qualities: [75],
   },
