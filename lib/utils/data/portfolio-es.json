@@ -223,6 +223,26 @@
       "tags": ["Shopify", "Liquid"]
     },
     {
+      "id": "42",
+      "category": "experiment",
+      "title": "Costa Rica Landing",
+      "description": "Página de aterrizaje turística de seis secciones construida a partir de un sistema de diseño escrito (DESIGN.md) con Next.js 16, Tailwind CSS v4 y shadcn/ui. Arquitectura de tokens de primitivos a semánticos a componentes, animaciones de aparición y hover que respetan prefers-reduced-motion, un carrusel Embla con paginador accesible, menú lateral móvil y formulario de newsletter validado, probado con Vitest y Testing Library. Ejercicio de diseño inspirado en visitcostarica.com, no es un sitio oficial.",
+      "excerpt": "Landing turística creada desde un sistema de diseño escrito. Ejercicio de diseño, no es un sitio oficial.",
+      "imageSrc": "/img/projects/costa-rica-landing.webp",
+      "url": "https://costa-rica-landing-livid.vercel.app/",
+      "tags": ["Next.js", "Tailwind", "shadcn/ui", "Embla"]
+    },
+    {
+      "id": "43",
+      "category": "experiment",
+      "title": "Agentic Design System",
+      "description": "Proyecto de práctica: un sistema de diseño pensado para ser consumido por agentes de IA, demostrado con una landing de fans de Red Dead Redemption 2 en inglés y español. Construido con Next.js 16, React 19, TypeScript y Tailwind CSS v4. Proyecto de fans y aprendizaje, no es oficial ni está afiliado a Rockstar Games.",
+      "excerpt": "Sistema de diseño para agentes de IA, mostrado en una landing no oficial de fans de RDR2.",
+      "imageSrc": "/img/projects/agentic-design-system.webp",
+      "url": "https://agentic-design-system-seven.vercel.app/es",
+      "tags": ["Next.js", "TypeScript", "Tailwind"]
+    },
+    {
       "id": "10",
       "category": "communityPlatform",
       "title": "Steam Women",

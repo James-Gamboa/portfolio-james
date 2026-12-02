@@ -231,6 +231,26 @@
       "tags": ["Shopify", "Liquid"]
     },
     {
+      "id": "42",
+      "category": "experiment",
+      "title": "Costa Rica Landing",
+      "description": "Six-section tourism landing page built from a written design system (DESIGN.md) with Next.js 16, Tailwind CSS v4 and shadcn/ui. Token architecture from primitives to semantic to component, scroll reveal and hover motion that respect prefers-reduced-motion, an Embla carousel with accessible pager, a mobile sheet menu and a validated newsletter form, tested with Vitest and Testing Library. A design exercise inspired by visitcostarica.com, not an official site.",
+      "excerpt": "Tourism landing built from a written design system. A design exercise, not an official site.",
+      "imageSrc": "/img/projects/costa-rica-landing.webp",
+      "url": "https://costa-rica-landing-livid.vercel.app/",
+      "tags": ["Next.js", "Tailwind", "shadcn/ui", "Embla"]
+    },
+    {
+      "id": "43",
+      "category": "experiment",
+      "title": "Agentic Design System",
+      "description": "Practice project: a design system built to be consumed by AI agents, demonstrated with a Red Dead Redemption 2 fan landing page in English and Spanish. Built with Next.js 16, React 19, TypeScript and Tailwind CSS v4. A fan and learning project, not official and not affiliated with Rockstar Games.",
+      "excerpt": "Design system for AI agents, shown on an unofficial RDR2 fan landing page.",
+      "imageSrc": "/img/projects/agentic-design-system.webp",
+      "url": "https://agentic-design-system-seven.vercel.app/en",
+      "tags": ["Next.js", "TypeScript", "Tailwind"]
+    },
+    {
       "id": "10",
       "category": "communityPlatform",
       "title": "Steam Women",
