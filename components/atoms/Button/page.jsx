@@ -33,7 +33,7 @@ const Button = ({
     return (
       <Link
         href={href}
-        className={`${baseClasses} ${tone} ${classes || "!ml-0"}`}
+        className={`${baseClasses} ${tone} ${classes || "ml-0!"}`}
         onClick={eventName ? () => trackEvent(eventName) : undefined}
         {...externalProps}
       >

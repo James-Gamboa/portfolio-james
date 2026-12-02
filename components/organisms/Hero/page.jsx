@@ -1,4 +1,8 @@
-import { Download, Github, Linkedin, Mail, MapPin } from "lucide-react";
+import { Download, Mail, MapPin } from "lucide-react";
+import {
+  GithubIcon,
+  LinkedinIcon,
+} from "@/components/atoms/BrandIcons/page";
 import CtaLink from "@/components/atoms/CtaLink/page.jsx";
 import { EVENTS } from "@/lib/analytics";
 import { cvPath } from "@/lib/cv";
@@ -99,7 +103,7 @@ const Hero = ({ lang, dict, data }) => {
               variant="ghost"
               event={EVENTS.linkedin}
             >
-              <Linkedin className="h-4 w-4" aria-hidden />
+              <LinkedinIcon className="h-4 w-4" aria-hidden />
               {hero.linkedin}
             </CtaLink>
           )}
@@ -110,7 +114,7 @@ const Hero = ({ lang, dict, data }) => {
               variant="ghost"
               event={EVENTS.github}
             >
-              <Github className="h-4 w-4" aria-hidden />
+              <GithubIcon className="h-4 w-4" aria-hidden />
               {hero.github}
             </CtaLink>
           )}
@@ -122,7 +126,7 @@ const Hero = ({ lang, dict, data }) => {
         <dl
           data-hero-line=""
           style={{ "--hero-i": 5 }}
-          className="grid grid-cols-2 overflow-hidden rounded-2xl border border-line bg-ink-raised/60 backdrop-blur-sm laptop:grid-cols-12"
+          className="grid grid-cols-2 overflow-hidden rounded-2xl border border-line bg-ink-raised/60 backdrop-blur-xs laptop:grid-cols-12"
         >
           {facts.map((fact) => {
             const isNumeric = fact.key === "clients" || fact.key === "since";

@@ -8,7 +8,7 @@ const EducationEntry = ({ name, org, dates }) => (
   <li className="relative border-l border-line pb-6 pl-5 last:pb-0">
     <span
       aria-hidden
-      className="absolute -left-[5px] top-2 h-2 w-2 rounded-full bg-content-subtle"
+      className="absolute left-[-5px] top-2 h-2 w-2 rounded-full bg-content-subtle"
     />
     <p className="text-sm font-medium uppercase tracking-[0.12em] text-content-subtle">
       {dates}

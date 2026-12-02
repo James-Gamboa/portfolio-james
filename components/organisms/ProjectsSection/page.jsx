@@ -31,7 +31,7 @@ const ProjectsSection = ({ projects = [], dict, lang }) => {
         </h2>
         <p
           data-pin-body=""
-          className="text-base leading-relaxed text-content-muted laptop:text-lg"
+          className="text-base leading-relaxed text-content-muted laptop:text-lg laptop:leading-7"
         >
           {projectDict.subtitle}
         </p>

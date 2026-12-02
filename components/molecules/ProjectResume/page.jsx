@@ -32,7 +32,7 @@ const ProjectResume = ({
         </div>
 
         <div className="min-w-0 w-full flex-1 space-y-3">
-          <h3 className="text-base font-semibold leading-snug text-white laptop:text-lg">
+          <h3 className="text-base font-semibold leading-snug text-white laptop:text-lg laptop:leading-7">
             {position}
           </h3>
 

@@ -1,4 +1,8 @@
-import { Download, Github, Linkedin, Mail } from "lucide-react";
+import { Download, Mail } from "lucide-react";
+import {
+  GithubIcon,
+  LinkedinIcon,
+} from "@/components/atoms/BrandIcons/page";
 import CtaLink from "@/components/atoms/CtaLink/page.jsx";
 import { EVENTS } from "@/lib/analytics";
 import { cvPath } from "@/lib/cv";
@@ -57,13 +61,13 @@ const Footer = ({ lang = "en", dict, data }) => {
           </CtaLink>
           {linkedin && (
             <CtaLink href={linkedin} external event={EVENTS.linkedin}>
-              <Linkedin className="h-4 w-4" aria-hidden />
+              <LinkedinIcon className="h-4 w-4" aria-hidden />
               {hero.linkedin || "LinkedIn"}
             </CtaLink>
           )}
           {github && (
             <CtaLink href={github} external event={EVENTS.github}>
-              <Github className="h-4 w-4" aria-hidden />
+              <GithubIcon className="h-4 w-4" aria-hidden />
               {hero.github || "GitHub"}
             </CtaLink>
           )}

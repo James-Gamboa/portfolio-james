@@ -11,7 +11,7 @@ import { cvPath } from "@/lib/cv";
 import { buildDesktopNavLinks } from "@/lib/nav";
 
 const navLinkClass =
-  "rounded-full px-3 py-2 text-sm font-medium text-content-muted transition-colors hover:bg-sky/10 hover:text-content focus-visible:outline focus-visible:outline-2 focus-visible:outline-sky";
+  "rounded-full px-3 py-2 text-sm font-medium text-content-muted transition-colors hover:bg-sky/10 hover:text-content focus-visible:outline-solid focus-visible:outline-2 focus-visible:outline-sky";
 
 /**
  * Sticky floating header: JG monogram + name, section links (desktop), a
@@ -42,7 +42,7 @@ const Header = ({ dict, data }) => {
     <header className="sticky top-3 z-40 mt-3 flex items-center justify-between gap-2 rounded-full border border-line bg-ink/75 py-1.5 pl-2 pr-1.5 shadow-[0_10px_40px_-12px_rgba(0,0,0,0.8)] backdrop-blur-xl tablet:pl-3 laptop:mt-5 laptop:pr-2">
       <Link
         href={`/${currentLang}`}
-        className="group flex min-w-0 items-center gap-2.5 rounded-full pr-2 focus-visible:outline focus-visible:outline-2 focus-visible:outline-sky"
+        className="group flex min-w-0 items-center gap-2.5 rounded-full pr-2 focus-visible:outline-solid focus-visible:outline-2 focus-visible:outline-sky"
       >
         <span className="relative inline-flex h-10 w-10 shrink-0 items-center justify-center">
           <span
