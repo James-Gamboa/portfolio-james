@@ -34,7 +34,7 @@ const FeaturedWorkCard = ({
         target="_blank"
         rel="noopener noreferrer"
         className={cn(
-          "relative flex h-full overflow-hidden rounded-3xl border border-line bg-ink-raised transition-colors duration-300 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky",
+          "relative flex h-full overflow-hidden rounded-3xl border border-line bg-ink-raised transition-colors duration-300 focus-visible:outline-solid focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky",
           wide ? "flex-col laptop:flex-row" : "flex-col",
         )}
       >
@@ -42,8 +42,8 @@ const FeaturedWorkCard = ({
           className={cn(
             "relative w-full shrink-0 overflow-hidden bg-ink-overlay",
             wide
-              ? "aspect-[16/10] laptop:aspect-auto laptop:min-h-[22rem] laptop:w-[58%]"
-              : "aspect-[16/10]",
+              ? "aspect-16/10 laptop:aspect-auto laptop:min-h-88 laptop:w-[58%]"
+              : "aspect-16/10",
           )}
         >
           <div data-parallax="" className="absolute inset-0">
@@ -66,7 +66,7 @@ const FeaturedWorkCard = ({
           </div>
           <div
             aria-hidden
-            className="absolute inset-0 bg-gradient-to-t from-ink/70 via-transparent to-transparent"
+            className="absolute inset-0 bg-linear-to-t from-ink/70 via-transparent to-transparent"
           />
         </div>
 

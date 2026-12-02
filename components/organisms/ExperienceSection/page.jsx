@@ -27,7 +27,7 @@ const ExperienceSection = ({ lang, dict, resume }) => {
         {/* Timeline rail */}
         <span
           aria-hidden
-          className="absolute bottom-2 left-[7px] top-2 w-px bg-gradient-to-b from-sky/70 via-line to-transparent laptop:left-[calc(25%-5px)]"
+          className="absolute bottom-2 left-[7px] top-2 w-px bg-linear-to-b from-sky/70 via-line to-transparent laptop:left-[calc(25%-5px)]"
         />
         {timeline.map((item, index) => (
           <li
@@ -82,7 +82,7 @@ const ExperienceSection = ({ lang, dict, resume }) => {
 
       <Link
         href={`/${lang}/${resumePath}`}
-        className="mt-10 inline-flex min-h-11 items-center gap-2 rounded-full border border-line px-5 text-base font-medium text-content transition-colors hover:border-sky/50 hover:bg-sky/10 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky"
+        className="mt-10 inline-flex min-h-11 items-center gap-2 rounded-full border border-line px-5 text-base font-medium text-content transition-colors hover:border-sky/50 hover:bg-sky/10 focus-visible:outline-solid focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky"
       >
         {experience.fullResume}
         <ArrowRight className="h-4 w-4" aria-hidden />

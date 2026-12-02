@@ -46,10 +46,10 @@ const WorkCard = ({
         rel="noopener noreferrer"
         className={cn(
           "flex h-full w-full min-w-0 flex-col overflow-hidden rounded-2xl border border-line bg-ink-raised/80 transition-[border-color,background-color,transform] duration-300 motion-safe:group-hover:-translate-y-1",
-          "hover:border-sky/50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky",
+          "hover:border-sky/50 focus-visible:outline-solid focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky",
         )}
       >
-        <div className="relative aspect-[16/10] w-full overflow-hidden bg-ink-overlay">
+        <div className="relative aspect-16/10 w-full overflow-hidden bg-ink-overlay">
           <div data-parallax="" className="absolute inset-0">
             <Image
               alt={imageAlt}

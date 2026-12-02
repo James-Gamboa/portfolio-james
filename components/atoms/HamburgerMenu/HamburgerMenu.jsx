@@ -145,7 +145,7 @@ const HamburgerMenu = ({ dict, lang, email }) => {
         isMounted &&
         createPortal(
           <div
-            className="menu-overlay fixed inset-0 z-[110] overscroll-none"
+            className="menu-overlay fixed inset-0 z-110 overscroll-none"
             data-state={isClosing ? "closed" : "open"}
             role="dialog"
             aria-modal="true"
@@ -165,7 +165,7 @@ const HamburgerMenu = ({ dict, lang, email }) => {
             >
               <button
                 aria-label="Close navigation menu"
-                className="absolute top-4 right-4 p-2 rounded-full bg-ink-raised text-white backdrop-blur-md focus:outline-none"
+                className="absolute top-4 right-4 p-2 rounded-full bg-ink-raised text-white backdrop-blur-md focus:outline-hidden"
                 onClick={() => closeMenu()}
                 tabIndex={0}
               >
@@ -183,7 +183,7 @@ const HamburgerMenu = ({ dict, lang, email }) => {
                       <a
                         key={link.href}
                         href={link.href}
-                        className="menu-item font-semibold text-3xl tablet:text-4xl transition-colors outline-none px-4 py-1 text-white"
+                        className="menu-item font-semibold text-3xl tablet:text-4xl transition-colors outline-hidden px-4 py-1 text-white"
                         tabIndex={0}
                         role="menuitem"
                         style={{ "--i": idx }}
@@ -198,7 +198,7 @@ const HamburgerMenu = ({ dict, lang, email }) => {
                     <Link
                       key={link.href}
                       href={link.href}
-                      className={`menu-item font-semibold text-3xl tablet:text-4xl transition-colors outline-none px-4 py-1 ${active ? "text-sky" : "text-white"}`}
+                      className={`menu-item font-semibold text-3xl tablet:text-4xl transition-colors outline-hidden px-4 py-1 ${active ? "text-sky" : "text-white"}`}
                       tabIndex={0}
                       role="menuitem"
                       style={{ "--i": idx }}

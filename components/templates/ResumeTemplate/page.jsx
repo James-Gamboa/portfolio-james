@@ -24,7 +24,7 @@ const ResumeTemplate = ({ lang = "en", dict, data }) => {
       <div className="container mx-auto mb-10">
         <Header dict={dict} data={data} />
         <main className="mt-10 w-full flex flex-col items-center">
-          <div className="w-full min-w-0 max-w-4xl rounded-lg bg-slate-800 p-5 shadow-sm mob:px-6 tablet:p-10 laptop:p-16 desktop:p-20">
+          <div className="w-full min-w-0 max-w-4xl rounded-lg bg-slate-800 p-5 shadow-xs mob:px-6 tablet:p-10 laptop:p-16 desktop:p-20">
             <h1 className="text-3xl font-semibold">
               {data.resume.name || data.name}
             </h1>

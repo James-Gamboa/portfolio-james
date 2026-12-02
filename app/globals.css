@@ -1,9 +1,96 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import "tailwindcss" source(none);
+@import "tw-animate-css";
 
-* {
-  font-family: var(--font-jakarta), system-ui, sans-serif;
+/* Scan only the app code (the v3 `content` globs), not docs or tooling files. */
+@source "../app";
+@source "../components";
+@source "../lib";
+
+/* Class-based dark mode, same as the v3 `darkMode: "class"` setting. */
+@custom-variant dark (&:is(.dark *));
+
+/* Design tokens, migrated 1:1 from the former tailwind.config.js. `inline`
+   keeps the utilities pointing at the runtime variables (--ink, --background,
+   ...), so the :root/.dark overrides below keep driving them. */
+@theme inline {
+  /* Same breakpoints as before; the default scale is dropped. */
+  --breakpoint-*: initial;
+  --breakpoint-mob: 375px;
+  --breakpoint-tablet: 768px;
+  --breakpoint-laptop: 1024px;
+  --breakpoint-desktop: 1280px;
+  --breakpoint-laptopl: 1440px;
+
+  --font-sans: var(--font-jakarta), system-ui, sans-serif;
+
+  /* Fluid display scale: hero name, section titles, eyebrow labels. */
+  --text-display: clamp(2.75rem, 1.6rem + 5.6vw, 5.75rem);
+  --text-display--line-height: 0.96;
+  --text-display--letter-spacing: -0.02em;
+  --text-title: clamp(2rem, 1.4rem + 2.6vw, 3.25rem);
+  --text-title--line-height: 1.04;
+  --text-title--letter-spacing: -0.02em;
+  --text-eyebrow: 0.75rem;
+  --text-eyebrow--line-height: 1rem;
+  --text-eyebrow--letter-spacing: 0.18em;
+
+  --radius-lg: var(--radius);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-sm: calc(var(--radius) - 4px);
+
+  /* Brand palette (see :root below). rgb channels keep opacity modifiers
+     working, e.g. bg-ink-raised/60. */
+  --color-ink: rgb(var(--ink));
+  --color-ink-raised: rgb(var(--ink-raised));
+  --color-ink-overlay: rgb(var(--ink-overlay));
+  --color-sky: rgb(var(--sky));
+  --color-sky-strong: rgb(var(--sky-strong));
+  --color-line: rgb(var(--line));
+  --color-content: rgb(var(--content));
+  --color-content-muted: rgb(var(--content-muted));
+  --color-content-subtle: rgb(var(--content-subtle));
+
+  /* shadcn/ui tokens. */
+  --color-background: hsl(var(--background));
+  --color-foreground: hsl(var(--foreground));
+  --color-card: hsl(var(--card));
+  --color-card-foreground: hsl(var(--card-foreground));
+  --color-popover: hsl(var(--popover));
+  --color-popover-foreground: hsl(var(--popover-foreground));
+  --color-primary: hsl(var(--primary));
+  --color-primary-foreground: hsl(var(--primary-foreground));
+  --color-secondary: hsl(var(--secondary));
+  --color-secondary-foreground: hsl(var(--secondary-foreground));
+  --color-muted: hsl(var(--muted));
+  --color-muted-foreground: hsl(var(--muted-foreground));
+  --color-accent: hsl(var(--accent));
+  --color-accent-foreground: hsl(var(--accent-foreground));
+  --color-destructive: hsl(var(--destructive));
+  --color-destructive-foreground: hsl(var(--destructive-foreground));
+  --color-border: hsl(var(--border));
+  --color-input: hsl(var(--input));
+  --color-ring: hsl(var(--ring));
+  --color-chart-1: hsl(var(--chart-1));
+  --color-chart-2: hsl(var(--chart-2));
+  --color-chart-3: hsl(var(--chart-3));
+  --color-chart-4: hsl(var(--chart-4));
+  --color-chart-5: hsl(var(--chart-5));
+}
+
+/* Tailwind v4 compatibility: v3 defaulted borders to gray-200 and the base
+   font to the Jakarta stack on every element. */
+@layer base {
+  *,
+  ::after,
+  ::before,
+  ::backdrop,
+  ::file-selector-button {
+    border-color: var(--color-gray-200, currentcolor);
+  }
+
+  * {
+    font-family: var(--font-jakarta), system-ui, sans-serif;
+  }
 }
 
 /* Brand tokens: the original site palette. Pure black surfaces, white text

@@ -93,7 +93,7 @@ const LanguageSelector = () => {
       <DropdownMenuTrigger asChild>
         <Button
           variant="outline"
-          className={`w-20 justify-between border-none focus:outline-none focus:ring-0 focus:border-none shadow-none transition-colors duration-200 ${isOpen ? "bg-slate-700 text-white" : "bg-[color:var(--color-background-surface)] text-[color:var(--color-text-primary)] hover:bg-slate-600 hover:text-white dark:hover:bg-slate-600"}`}
+          className={`w-20 justify-between border-none focus:outline-hidden focus:ring-0 focus:border-none shadow-none transition-colors duration-200 ${isOpen ? "bg-slate-700 text-white" : "bg-(--color-background-surface) text-(--color-text-primary) hover:bg-slate-600 hover:text-white dark:hover:bg-slate-600"}`}
         >
           <div className="flex items-center gap-2">
             {currentLanguage.flag}
@@ -107,12 +107,12 @@ const LanguageSelector = () => {
         </Button>
       </DropdownMenuTrigger>
 
-      <DropdownMenuContent className="z-[120] w-20 bg-slate-800 text-white shadow-none border-none focus:outline-none focus:ring-0 focus:border-none hover:bg-slate-700 hover:text-white">
+      <DropdownMenuContent className="z-120 w-20 bg-slate-800 text-white shadow-none border-none focus:outline-hidden focus:ring-0 focus:border-none hover:bg-slate-700 hover:text-white">
         {languages.map((lang) => (
           <DropdownMenuItem
             key={lang.code}
             onClick={() => handleLanguageChange(lang.code)}
-            className="flex items-center gap-2 cursor-pointer border-none focus:outline-none focus:ring-0 focus:border-none shadow-none hover:bg-slate-700 hover:text-white"
+            className="flex items-center gap-2 cursor-pointer border-none focus:outline-hidden focus:ring-0 focus:border-none shadow-none hover:bg-slate-700 hover:text-white"
           >
             {lang.flag}
             <span className="font-medium">{lang.name}</span>

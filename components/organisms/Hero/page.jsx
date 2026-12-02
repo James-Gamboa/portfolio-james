@@ -126,7 +126,7 @@ const Hero = ({ lang, dict, data }) => {
         <dl
           data-hero-line=""
           style={{ "--hero-i": 5 }}
-          className="grid grid-cols-2 overflow-hidden rounded-2xl border border-line bg-ink-raised/60 backdrop-blur-sm laptop:grid-cols-12"
+          className="grid grid-cols-2 overflow-hidden rounded-2xl border border-line bg-ink-raised/60 backdrop-blur-xs laptop:grid-cols-12"
         >
           {facts.map((fact) => {
             const isNumeric = fact.key === "clients" || fact.key === "since";
