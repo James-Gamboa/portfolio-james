@@ -117,10 +117,10 @@
     {
       "id": "29",
       "category": "gaming",
-      "title": "Lootwire",
-      "description": "Desarrollé Lootwire, una plataforma gaming de noticias, tendencias en vivo y ofertas. Integra un catálogo con IGDB, titulares y jugadores activos de Steam, lo que se transmite en vivo en Twitch, juegos gratis de Epic Games Store y las mejores ofertas vía CheapShark. Construido con Next.js, TypeScript, Tailwind CSS, Zod, Lenis y animaciones GSAP.",
-      "excerpt": "Plataforma gaming con noticias, tendencias en vivo de Twitch, juegos gratis y ofertas sobre un catálogo IGDB.",
-      "imageSrc": "/img/projects/lootwire.webp",
+      "title": "Jamesplay",
+      "description": "Desarrollé Jamesplay, una plataforma gaming de noticias, tendencias en vivo, lanzamientos y ofertas. Su catálogo con IGDB ordena los juegos por relevancia (PopScore de IGDB, hype, seguidores y reseñas) para que los grandes lanzamientos aparezcan primero. Además muestra jugadores activos en Steam, lo que se transmite en vivo en Twitch, juegos gratis de Epic Games Store y las mejores ofertas vía CheapShark. Construido con Next.js, TypeScript, Tailwind CSS, Zod, Lenis y animaciones GSAP.",
+      "excerpt": "Plataforma gaming con lanzamientos ordenados por relevancia, tendencias de Twitch, juegos gratis y ofertas.",
+      "imageSrc": "/img/projects/jamesplay.webp",
       "url": "https://gaming-platform-two.vercel.app/es"
     },
     {
