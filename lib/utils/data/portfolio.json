@@ -128,7 +128,7 @@
       "title": "Lootwire",
       "description": "Developed Lootwire, a gaming wire for news, live trends, and loot. It combines an IGDB-powered catalog, Steam headlines and live player counts, what's live on Twitch, free Epic Games Store titles, and the best store deals via CheapShark. Built with Next.js, TypeScript, Tailwind CSS, Zod, Lenis, and GSAP animations.",
       "excerpt": "Gaming wire with news, live Twitch trends, free games, and deals from an IGDB-powered catalog.",
-      "imageSrc": "/img/projects/jamesxp.webp",
+      "imageSrc": "/img/projects/lootwire.webp",
       "url": "https://gaming-platform-two.vercel.app/en"
     },
     {
