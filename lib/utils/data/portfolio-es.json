@@ -117,9 +117,9 @@
     {
       "id": "29",
       "category": "gaming",
-      "title": "JamesXP",
-      "description": "Desarrollé JamesXP, plataforma independiente de noticias gaming con layout editorial tipo esports — titulares Steam, carriles RAWG y datos de catálogo en tiempo real. Construido con Next.js, TypeScript, Tailwind CSS, Lenis y animaciones GSAP.",
-      "excerpt": "Plataforma de noticias de videojuegos con estilo esports: titulares de Steam y catálogo de RAWG.",
+      "title": "Lootwire",
+      "description": "Desarrollé Lootwire, una plataforma gaming de noticias, tendencias en vivo y ofertas. Integra un catálogo con IGDB, titulares y jugadores activos de Steam, lo que se transmite en vivo en Twitch, juegos gratis de Epic Games Store y las mejores ofertas vía CheapShark. Construido con Next.js, TypeScript, Tailwind CSS, Zod, Lenis y animaciones GSAP.",
+      "excerpt": "Plataforma gaming con noticias, tendencias en vivo de Twitch, juegos gratis y ofertas sobre un catálogo IGDB.",
       "imageSrc": "/img/projects/jamesxp.webp",
       "url": "https://gaming-platform-two.vercel.app/es"
     },
