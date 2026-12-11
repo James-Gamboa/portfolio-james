@@ -120,7 +120,7 @@
       "title": "Lootwire",
       "description": "Desarrollé Lootwire, una plataforma gaming de noticias, tendencias en vivo y ofertas. Integra un catálogo con IGDB, titulares y jugadores activos de Steam, lo que se transmite en vivo en Twitch, juegos gratis de Epic Games Store y las mejores ofertas vía CheapShark. Construido con Next.js, TypeScript, Tailwind CSS, Zod, Lenis y animaciones GSAP.",
       "excerpt": "Plataforma gaming con noticias, tendencias en vivo de Twitch, juegos gratis y ofertas sobre un catálogo IGDB.",
-      "imageSrc": "/img/projects/jamesxp.webp",
+      "imageSrc": "/img/projects/lootwire.webp",
       "url": "https://gaming-platform-two.vercel.app/es"
     },
     {
