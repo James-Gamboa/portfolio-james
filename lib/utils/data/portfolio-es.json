@@ -118,8 +118,8 @@
       "id": "29",
       "category": "gaming",
       "title": "Jamesplay",
-      "description": "Desarrollé Jamesplay, una plataforma gaming de noticias, tendencias en vivo, lanzamientos y ofertas. Su catálogo con IGDB ordena los juegos por relevancia (PopScore de IGDB, hype, seguidores y reseñas) para que los grandes lanzamientos aparezcan primero. Además muestra jugadores activos en Steam, lo que se transmite en vivo en Twitch, juegos gratis de Epic Games Store y las mejores ofertas vía CheapShark. Construido con Next.js, TypeScript, Tailwind CSS, Zod, Lenis y animaciones GSAP.",
-      "excerpt": "Plataforma gaming con lanzamientos ordenados por relevancia, tendencias de Twitch, juegos gratis y ofertas.",
+      "description": "Desarrollé Jamesplay, una plataforma gaming de noticias, tendencias en vivo, lanzamientos y ofertas. Su catálogo con IGDB ordena los juegos por relevancia (PopScore de IGDB, hype, seguidores y reseñas) para que los grandes lanzamientos aparezcan primero. Además muestra jugadores activos en Steam, lo que se transmite en vivo en Twitch, juegos gratis de Epic Games Store y las mejores ofertas vía CheapShark. Un bot de Telegram complementario, que GitHub Actions ejecuta cada tres horas, envía alertas con portada de juegos gratis de PC en Epic, Steam y GOG, juegos gratis de PlayStation, el catálogo mensual de PS Plus y los títulos que lo abandonan, y juegos conocidos de PlayStation Store rebajados a $2.99 o menos. Construido con Next.js, TypeScript, Tailwind CSS, Zod, Lenis y animaciones GSAP.",
+      "excerpt": "Plataforma gaming con lanzamientos ordenados por relevancia, tendencias de Twitch, juegos gratis, ofertas y un bot de alertas en Telegram.",
       "imageSrc": "/img/projects/jamesplay.webp",
       "url": "https://gaming-platform-two.vercel.app/es"
     },

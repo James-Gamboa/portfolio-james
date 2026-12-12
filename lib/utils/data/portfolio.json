@@ -126,8 +126,8 @@
       "id": "29",
       "category": "gaming",
       "title": "Jamesplay",
-      "description": "Developed Jamesplay, a gaming platform for news, live trends, releases, and deals. Its IGDB-powered catalog ranks games by relevance, combining IGDB PopScore, hype, follows, and review counts, so big releases surface first. It also shows Steam live player counts, what's live on Twitch, free Epic Games Store titles, and the best store deals via CheapShark. Built with Next.js, TypeScript, Tailwind CSS, Zod, Lenis, and GSAP animations.",
-      "excerpt": "Gaming platform with relevance-ranked releases, live Twitch trends, free games, and deals.",
+      "description": "Developed Jamesplay, a gaming platform for news, live trends, releases, and deals. Its IGDB-powered catalog ranks games by relevance, combining IGDB PopScore, hype, follows, and review counts, so big releases surface first. It also shows Steam live player counts, what's live on Twitch, free Epic Games Store titles, and the best store deals via CheapShark. A companion Telegram bot, run every three hours by GitHub Actions, sends alerts with cover art for free PC games on Epic, Steam, and GOG, free PlayStation games, the monthly PS Plus lineup and titles leaving it, and well-known PlayStation Store games discounted to $2.99 or less. Built with Next.js, TypeScript, Tailwind CSS, Zod, Lenis, and GSAP animations.",
+      "excerpt": "Gaming platform with relevance-ranked releases, live Twitch trends, free games, deals, and a Telegram alerts bot.",
       "imageSrc": "/img/projects/jamesplay.webp",
       "url": "https://gaming-platform-two.vercel.app/en"
     },
